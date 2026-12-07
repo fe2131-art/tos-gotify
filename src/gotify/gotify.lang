@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Gotify TOS 7 Docker application.
+# File name MUST be: gotify.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Gotify"
+auth = "__PUBLISHER__"
+descript = "Gotify 是一款自托管推送通知服务器，通过 WebSocket 实时发送和接收消息，提供网页界面、安卓应用和命令行客户端。基于 Gotify 官方 Docker 镜像（MIT 许可证）打包。所有数据保存在单个 SQLite 数据库中，无需外部数据库。默认登录为 admin / admin，首次登录后请立即修改密码。在网页界面中创建应用以获取令牌，然后用简单的 HTTP 请求向其发送消息。"
+
+[zh-hk]
+name = "Gotify"
+auth = "__PUBLISHER__"
+descript = "Gotify 是一款自託管推送通知伺服器，透過 WebSocket 即時發送和接收訊息，提供網頁介面、安卓應用程式和命令列用戶端。基於 Gotify 官方 Docker 映像（MIT 授權）打包。所有數據保存在單個 SQLite 數據庫中，無需外部數據庫。預設登錄為 admin / admin，首次登錄後請立即修改密碼。在網頁介面中建立應用程式以取得權杖，然後用簡單的 HTTP 請求向其發送訊息。"
+
+[en-us]
+name = "Gotify"
+auth = "__PUBLISHER__"
+descript = "Gotify is a self-hosted push notification server that sends and receives messages in real time over WebSocket, with a web UI, an Android app and a CLI client. Packaged from the official Gotify Docker image (MIT license). All data lives in a single SQLite database, so no external database is needed. The default login is admin / admin — change the password immediately after the first login. Create an application in the web UI to get a token, then send messages to it with a simple HTTP request."
+
+[ko-kr]
+name = "Gotify"
+auth = "__PUBLISHER__"
+descript = "Gotify는 WebSocket으로 실시간 메시지를 보내고 받는 셀프 호스팅 푸시 알림 서버로, 웹 UI, Android 앱, CLI 클라이언트를 제공합니다. 공식 Gotify Docker 이미지(MIT 라이선스)를 기반으로 패키징되었습니다. 모든 데이터는 단일 SQLite 데이터베이스에 저장되므로 외부 데이터베이스가 필요 없습니다. 기본 로그인은 admin / admin이며, 첫 로그인 후 즉시 비밀번호를 변경하세요. 웹 UI에서 애플리케이션을 만들어 토큰을 발급받은 뒤, 간단한 HTTP 요청으로 메시지를 보낼 수 있습니다."
+
+[ja-jp]
+name = "Gotify"
+auth = "__PUBLISHER__"
+descript = "Gotify は WebSocket でリアルタイムにメッセージを送受信するセルフホスト型プッシュ通知サーバーで、Web UI、Android アプリ、CLI クライアントを備えています。公式 Gotify Docker イメージ（MIT ライセンス）を基にパッケージ化しました。すべてのデータは単一の SQLite データベースに保存されるため、外部データベースは不要です。既定のログインは admin / admin です。初回ログイン後すぐにパスワードを変更してください。Web UI でアプリケーションを作成してトークンを取得し、シンプルな HTTP リクエストでメッセージを送信できます。"
+
+[de-de]
+name = "Gotify"
+auth = "__PUBLISHER__"
+descript = "Gotify ist ein selbst gehosteter Push-Benachrichtigungsserver, der Nachrichten in Echtzeit über WebSocket sendet und empfängt, mit Web-UI, Android-App und CLI-Client. Paketiert aus dem offiziellen Gotify-Docker-Image (MIT-Lizenz). Alle Daten liegen in einer einzigen SQLite-Datenbank, sodass keine externe Datenbank nötig ist. Die Standard-Anmeldung lautet admin / admin — ändern Sie das Passwort sofort nach der ersten Anmeldung. Legen Sie in der Web-UI eine Anwendung an, um ein Token zu erhalten, und senden Sie dann Nachrichten per einfachem HTTP-Request dorthin."
+
+[fr-fr]
+name = "Gotify"
+auth = "__PUBLISHER__"
+descript = "Gotify est un serveur de notifications push auto-hébergé qui envoie et reçoit des messages en temps réel via WebSocket, avec une interface web, une application Android et un client en ligne de commande. Package créé à partir de l'image Docker officielle de Gotify (licence MIT). Toutes les données résident dans une seule base SQLite, sans base de données externe. L'identifiant par défaut est admin / admin — changez le mot de passe immédiatement après la première connexion. Créez une application dans l'interface web pour obtenir un jeton, puis envoyez-lui des messages par une simple requête HTTP."
+
+[it-it]
+name = "Gotify"
+auth = "__PUBLISHER__"
+descript = "Gotify è un server di notifiche push self-hosted che invia e riceve messaggi in tempo reale tramite WebSocket, con interfaccia web, app Android e client da riga di comando. Pacchetto basato sull'immagine Docker ufficiale di Gotify (licenza MIT). Tutti i dati risiedono in un unico database SQLite, senza bisogno di un database esterno. L'accesso predefinito è admin / admin — cambiate la password subito dopo il primo accesso. Create un'applicazione nell'interfaccia web per ottenere un token, poi inviatele messaggi con una semplice richiesta HTTP."
+
+[es-es]
+name = "Gotify"
+auth = "__PUBLISHER__"
+descript = "Gotify es un servidor de notificaciones push autoalojado que envía y recibe mensajes en tiempo real por WebSocket, con interfaz web, aplicación para Android y cliente de línea de comandos. Empaquetado a partir de la imagen Docker oficial de Gotify (licencia MIT). Todos los datos viven en una única base de datos SQLite, sin necesidad de base de datos externa. El inicio de sesión predeterminado es admin / admin: cambia la contraseña inmediatamente después del primer inicio de sesión. Crea una aplicación en la interfaz web para obtener un token y luego envíale mensajes con una simple petición HTTP."
+
+[hu-hu]
+name = "Gotify"
+auth = "__PUBLISHER__"
+descript = "A Gotify egy saját üzemeltetésű push-értesítési szerver, amely WebSocketon keresztül valós időben küld és fogad üzeneteket, webes felülettel, Android-alkalmazással és parancssori klienssel. A hivatalos Gotify Docker-kép (MIT licenc) alapján csomagolva. Minden adat egyetlen SQLite adatbázisban van, így nincs szükség külső adatbázisra. Az alapértelmezett belépés admin / admin — az első belépés után azonnal változtassa meg a jelszót. Hozzon létre egy alkalmazást a webes felületen a token megszerzéséhez, majd küldjön neki üzeneteket egy egyszerű HTTP kéréssel."
+
+[pl-pl]
+name = "Gotify"
+auth = "__PUBLISHER__"
+descript = "Gotify to samodzielnie hostowany serwer powiadomień push, który wysyła i odbiera wiadomości w czasie rzeczywistym przez WebSocket, z interfejsem webowym, aplikacją na Androida i klientem wiersza poleceń. Spakietowany z oficjalnego obrazu Docker Gotify (licencja MIT). Wszystkie dane znajdują się w jednej bazie danych SQLite, więc zewnętrzna baza danych nie jest potrzebna. Domyślne logowanie to admin / admin — zmień hasło natychmiast po pierwszym zalogowaniu. Utwórz aplikację w interfejsie webowym, aby uzyskać token, a następnie wysyłaj do niej wiadomości prostym żądaniem HTTP."
+
+[tr-tr]
+name = "Gotify"
+auth = "__PUBLISHER__"
+descript = "Gotify, WebSocket üzerinden gerçek zamanlı mesaj gönderen ve alan, web arayüzü, Android uygulaması ve CLI istemcisi bulunan, kendi kendine barındırılan bir push bildirim sunucusudur. Resmî Gotify Docker görüntüsünden (MIT lisansı) paketlenmiştir. Tüm veriler tek bir SQLite veritabanında tutulur, harici veritabanı gerekmez. Varsayılan giriş admin / admin şeklindedir — ilk girişten hemen sonra parolayı değiştirin. Bir belirteç almak için web arayüzünde bir uygulama oluşturun, ardından basit bir HTTP isteğiyle ona mesaj gönderin."
+
+[ru-ru]
+name = "Gotify"
+auth = "__PUBLISHER__"
+descript = "Gotify — это self-hosted сервер push-уведомлений, который отправляет и получает сообщения в реальном времени по WebSocket, с веб-интерфейсом, приложением для Android и CLI-клиентом. Собран из официального Docker-образа Gotify (лицензия MIT). Все данные хранятся в одной базе данных SQLite, внешняя база данных не нужна. Логин по умолчанию — admin / admin: смените пароль сразу после первого входа. Создайте приложение в веб-интерфейсе, чтобы получить токен, а затем отправляйте ему сообщения простым HTTP-запросом."
+
+[pt-pt]
+name = "Gotify"
+auth = "__PUBLISHER__"
+descript = "O Gotify é um servidor de notificações push auto-hospedado que envia e recebe mensagens em tempo real por WebSocket, com interface web, aplicação Android e cliente de linha de comandos. Empacotado a partir da imagem Docker oficial do Gotify (licença MIT). Todos os dados ficam numa única base de dados SQLite, sem necessidade de base de dados externa. O início de sessão predefinido é admin / admin — altere a palavra-passe imediatamente após o primeiro início de sessão. Crie uma aplicação na interface web para obter um token e depois envie-lhe mensagens com um simples pedido HTTP."
+
+[cs-cz]
+name = "Gotify"
+auth = "__PUBLISHER__"
+descript = "Gotify je self-hosted server push notifikací, který odesílá a přijímá zprávy v reálném čase přes WebSocket, s webovým rozhraním, aplikací pro Android a klientem příkazového řádku. Zabalen z oficiálního Docker obrazu Gotify (licence MIT). Všechna data jsou v jediné databázi SQLite, takže není potřeba externí databáze. Výchozí přihlášení je admin / admin — heslo změňte ihned po prvním přihlášení. Vytvořte ve webovém rozhraní aplikaci pro získání tokenu a pak jí posílejte zprávy jednoduchým HTTP požadavkem."
+
+[da-dk]
+name = "Gotify"
+auth = "__PUBLISHER__"
+descript = "Gotify er en selvhostet push-notifikationsserver, der sender og modtager beskeder i realtid via WebSocket, med web-UI, Android-app og CLI-klient. Pakket fra det officielle Gotify Docker-image (MIT-licens). Alle data ligger i en enkelt SQLite-database, så der er ikke brug for en ekstern database. Standardlogin er admin / admin — skift adgangskoden straks efter første login. Opret en applikation i web-UI'en for at få et token, og send derefter beskeder til den med en simpel HTTP-forespørgsel."
+
+[nl-nl]
+name = "Gotify"
+auth = "__PUBLISHER__"
+descript = "Gotify is een zelfgehoste pushmeldingsserver die berichten in realtime verzendt en ontvangt via WebSocket, met een web-UI, een Android-app en een CLI-client. Verpakt vanuit de officiële Gotify Docker-image (MIT-licentie). Alle gegevens staan in één SQLite-database, dus er is geen externe database nodig. De standaardlogin is admin / admin — wijzig het wachtwoord onmiddellijk na de eerste aanmelding. Maak een applicatie aan in de web-UI om een token te krijgen en stuur er vervolgens berichten naartoe met een eenvoudig HTTP-verzoek."
+
+[nb-no]
+name = "Gotify"
+auth = "__PUBLISHER__"
+descript = "Gotify er en selvhostet push-varslingsserver som sender og mottar meldinger i sanntid over WebSocket, med web-UI, Android-app og CLI-klient. Pakket fra det offisielle Gotify Docker-bildet (MIT-lisens). Alle data ligger i én enkelt SQLite-database, så ingen ekstern database trengs. Standardinnloggingen er admin / admin — bytt passordet umiddelbart etter første innlogging. Opprett en applikasjon i web-UI-et for å få et token, og send deretter meldinger til den med en enkel HTTP-forespørsel."
+
+[sv-se]
+name = "Gotify"
+auth = "__PUBLISHER__"
+descript = "Gotify är en självhostad pushnotisserver som skickar och tar emot meddelanden i realtid över WebSocket, med webb-UI, Android-app och CLI-klient. Paketerad från den officiella Gotify Docker-avbildningen (MIT-licens). All data finns i en enda SQLite-databas, så ingen extern databas behövs. Standardinloggningen är admin / admin — byt lösenordet omedelbart efter första inloggningen. Skapa en applikation i webb-UI:t för att få en token och skicka sedan meddelanden till den med en enkel HTTP-förfrågan."
+
+[el-gr]
+name = "Gotify"
+auth = "__PUBLISHER__"
+descript = "Το Gotify είναι ένας self-hosted διακομιστής ειδοποιήσεων push που στέλνει και λαμβάνει μηνύματα σε πραγματικό χρόνο μέσω WebSocket, με web UI, εφαρμογή Android και client γραμμής εντολών. Συσκευασμένο από την επίσημη εικόνα Docker του Gotify (άδεια MIT). Όλα τα δεδομένα βρίσκονται σε μία μόνο βάση δεδομένων SQLite, οπότε δεν χρειάζεται εξωτερική βάση δεδομένων. Η προεπιλεγμένη σύνδεση είναι admin / admin — αλλάξτε τον κωδικό πρόσβασης αμέσως μετά την πρώτη σύνδεση. Δημιουργήστε μια εφαρμογή στο web UI για να λάβετε ένα token και στη συνέχεια στείλτε της μηνύματα με ένα απλό αίτημα HTTP."
+
+[ro-ro]
+name = "Gotify"
+auth = "__PUBLISHER__"
+descript = "Gotify este un server de notificări push auto-găzduit care trimite și primește mesaje în timp real prin WebSocket, cu interfață web, aplicație Android și client de linie de comandă. Împachetat din imaginea Docker oficială Gotify (licența MIT). Toate datele se află într-o singură bază de date SQLite, deci nu este nevoie de o bază de date externă. Autentificarea implicită este admin / admin — schimbați parola imediat după prima autentificare. Creați o aplicație în interfața web pentru a obține un token, apoi trimiteți-i mesaje cu o simplă cerere HTTP."
+
+[th-th]
+name = "Gotify"
+auth = "__PUBLISHER__"
+descript = "Gotify คือเซิร์ฟเวอร์แจ้งเตือนแบบพุชที่โฮสต์เอง ซึ่งส่งและรับข้อความแบบเรียลไทม์ผ่าน WebSocket พร้อมเว็บ UI แอป Android และไคลเอ็นต์ CLI บรรจุจากอิมเมจ Docker อย่างเป็นทางการของ Gotify (สัญญาอนุญาต MIT) ข้อมูลทั้งหมดอยู่ในฐานข้อมูล SQLite เดียว จึงไม่ต้องใช้ฐานข้อมูลภายนอก การเข้าสู่ระบบเริ่มต้นคือ admin / admin โปรดเปลี่ยนรหัสผ่านทันทีหลังเข้าสู่ระบบครั้งแรก สร้างแอปพลิเคชันในเว็บ UI เพื่อรับโทเค็น แล้วส่งข้อความถึงแอปนั้นด้วยคำขอ HTTP ง่ายๆ"
+
+[vi-vn]
+name = "Gotify"
+auth = "__PUBLISHER__"
+descript = "Gotify là máy chủ thông báo đẩy tự lưu trữ, gửi và nhận tin nhắn theo thời gian thực qua WebSocket, với giao diện web, ứng dụng Android và client CLI. Được đóng gói từ image Docker chính thức của Gotify (giấy phép MIT). Mọi dữ liệu nằm trong một cơ sở dữ liệu SQLite duy nhất, nên không cần cơ sở dữ liệu bên ngoài. Đăng nhập mặc định là admin / admin — hãy đổi mật khẩu ngay sau lần đăng nhập đầu tiên. Tạo một ứng dụng trong giao diện web để lấy token, rồi gửi tin nhắn tới ứng dụng đó bằng một yêu cầu HTTP đơn giản."
+
+[id-id]
+name = "Gotify"
+auth = "__PUBLISHER__"
+descript = "Gotify adalah server notifikasi push yang di-hosting sendiri yang mengirim dan menerima pesan secara real-time melalui WebSocket, dengan UI web, aplikasi Android, dan klien CLI. Dikemas dari image Docker resmi Gotify (lisensi MIT). Semua data berada dalam satu database SQLite, sehingga tidak memerlukan database eksternal. Login default adalah admin / admin — ubah kata sandi segera setelah login pertama. Buat aplikasi di UI web untuk mendapatkan token, lalu kirim pesan ke aplikasi tersebut dengan permintaan HTTP sederhana."
+
+[ar-sa]
+name = "Gotify"
+auth = "__PUBLISHER__"
+descript = "Gotify is a self-hosted push notification server that sends and receives messages in real time over WebSocket, with a web UI, an Android app and a CLI client. Packaged from the official Gotify Docker image (MIT license). All data lives in a single SQLite database, so no external database is needed. The default login is admin / admin — change the password immediately after the first login. Create an application in the web UI to get a token, then send messages to it with a simple HTTP request."
+
+[he-il]
+name = "Gotify"
+auth = "__PUBLISHER__"
+descript = "Gotify is a self-hosted push notification server that sends and receives messages in real time over WebSocket, with a web UI, an Android app and a CLI client. Packaged from the official Gotify Docker image (MIT license). All data lives in a single SQLite database, so no external database is needed. The default login is admin / admin — change the password immediately after the first login. Create an application in the web UI to get a token, then send messages to it with a simple HTTP request."

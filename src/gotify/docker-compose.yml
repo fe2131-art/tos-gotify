@@ -1,0 +1,51 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    image: gotify/server:3.2.0
+    container_name: __APP_ID__
+    restart: unless-stopped
+    volumes:
+      # /app/data is the server home: the SQLite database
+      # (gotify.db), uploaded images and configuration all live
+      # here. Upstream documents -v ./data:/app/data, so an empty
+      # TOS data folder is filled the same way and nothing is
+      # hidden by the mount.
+      - /Volume1/DockerAppData/__APP_ID__/data:/app/data
+    # Web UI only (the image exposes 80/tcp). Gotify serves the
+    # web UI, the REST API and the WebSocket stream on this one
+    # port, so there is nothing else to publish.
+    ports:
+      - "18099:80"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    # No user: line. The image has no USER in its config — it
+    # runs as root by design (a single static Go binary started
+    # by ./gotify-app serve, writing only /app/data), the same
+    # reasoning as Gitea #5 / Stirling-PDF #6 / Linkding #8:
+    # do not force a user the image was not designed for.
+    # No GOTIFY_DEFAULTUSER_PASS is set: the upstream default
+    # login is admin / admin and the .lang tells the user to
+    # change the password immediately after the first login.
+    # No baked-in secret.
+    healthcheck:
+      # The image ships its own HEALTHCHECK (curl on /health),
+      # repeated here with the pipeline's usual timings so the
+      # probe is visible in the package. /health answers 200
+      # with {"health":"green","database":"green"} as soon as the
+      # server is up, before any login, so a fresh install reports
+      # healthy right away (verified live, see
+      # research/terramaster-apps-20.md).
+      # Gotify is a single Go binary with SQLite, so it starts
+      # in seconds; the 60s start_period is still generous for
+      # a NAS-class host.
+      test: ["CMD-SHELL", "curl --fail http://localhost:80/health >/dev/null || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+x-app-meta:
+  web:
+    port: 18099
+    protocol: http
