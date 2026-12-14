@@ -9,8 +9,7 @@ Gotify is a self-hosted push notification server: create an application
 in the web UI to get a token, then send messages to it with a simple
 HTTP request. All data lives in a single SQLite database, so no external
 database is needed. Packaged from the official Gotify Docker image (MIT
-license). The default login is admin / admin — change the password
-immediately after the first login.
+license). On first start the package generates a random admin password and stores it in the app's data folder (`.defaultpass`); log in as admin with that password and change it in the web UI — there is no default password.
 
 ## Package contents
 
@@ -28,7 +27,7 @@ Chapter 9 (Docker Development) and contains exactly four files:
 The package runs the **official upstream Docker image**
 `gotify/server:3.2.0` (multi-architecture: `linux/amd64` +
 `linux/arm64`), pinned to a fixed version tag. The image is a single
-static Go binary that runs as root by design and stores everything —
+static Go binary that this package runs as user 1000:1000 (non-root) and stores everything —
 applications, tokens, users and message history — in the SQLite database
 at `/app/data/gotify.db`, mounted from the app's data folder. The image
 ships its own healthcheck (`curl --fail http://localhost:$GOTIFY_SERVER_PORT/health`),
@@ -62,4 +61,4 @@ This packaging is not affiliated with or endorsed by the upstream project; all t
 
 ## Third-party API disclosure
 
-Third-party API disclosure: this packaging adds no third-party API calls, analytics or telemetry of its own. Any external connections are made by the upstream application itself as part of its own features (such as integrations, notifications or update checks that the user configures or enables), sending only the data needed for those features to the destinations involved; see the upstream documentation linked above for details.
+Third-party API disclosure: this package makes no automatic external calls, sends no telemetry and performs no update checks. Messages are delivered only to the clients and WebSocket connections you configure.
